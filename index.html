@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header Example</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="styles.css/styles.css">
+    <link rel="stylesheet" href="styles.css/accordion.css">
+
+
+</head>
+
+<body>
+    <a id="top"></a>
+    <!-- header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg bg-white shadow-sm p-3">
+            <div class="container">
+                <a class="navbar-brand" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu"
+                    aria-controls="offcanvasMenu">
+                    <img src="img/image-removebg-preview.png" alt="Logo" class="logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">HOME</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#tournament" id="servicesDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">TOURNAMENT</a>
+                            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                                <li><a class="dropdown-item" href="#">Web Development</a></li>
+                                <li><a class="dropdown-item" href="#">Game Design</a></li>
+                                <li><a class="dropdown-item" href="#">Marketing</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#game art" id="gamesDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">GAME ART</a>
+                            <ul class="dropdown-menu" aria-labelledby="gamesDropdown">
+                                <li><a class="dropdown-item" href="#">Action Games</a></li>
+                                <li><a class="dropdown-item" href="#">Strategy Games</a></li>
+                                <li><a class="dropdown-item" href="#">Puzzle Games</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#strem" id="blogDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">STREAM</a>
+                            <ul class="dropdown-menu" aria-labelledby="blogDropdown">
+                                <li><a class="dropdown-item" href="#">Latest News</a></li>
+                                <li><a class="dropdown-item" href="#">Tech Trends</a></li>
+                                <li><a class="dropdown-item" href="#">Gaming Insights</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#news" id="pagesDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">NEWS</a>
+                            <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+                                <li><a class="dropdown-item" href="#">Contact</a></li>
+                                <li><a class="dropdown-item" href="#">FAQ</a></li>
+                                <li><a class="dropdown-item" href="#">Support</a></li>
+                            </ul>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#about us" id="pagesDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">ABOUT US</a>
+                            <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+                                <li><a class="dropdown-item" href="#">Contact</a></li>
+                                <li><a class="dropdown-item" href="#">FAQ</a></li>
+                                <li><a class="dropdown-item" href="#">Support</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Offcanvas Menu -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasMenuLabel">Menu</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="list-unstyled">
+
+                <li><a href="#carouselexample" class="nav-link">HOME</a></li>
+                <li><a href="#tournament" class="nav-link">TOURNAMENY</a></li>
+                <li><a href="#qgame art" class="nav-link">GAME ART </a></li>
+                <li><a href="# product" class="nav-link">PRODUCT</a></li>
+                <li><a href="#stream" class="nav-link">STREAM</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+
+
+    <!-- carousel img -->
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://4kwallpapers.com/images/walls/thumbs_2t/21053.jpeg" class="d-block w-100"
+                    alt="Slide 1">
+                <div class="overlay">
+                    <div class="sliding-shape"></div>
+                    <div class="overlay-content">
+                        <h2 class="strong">Cybercity 2056</h2>
+                        <p>Class aptent taciti sociosqu ad litora torquent per <br> conubia, per inceptos himenaeos.
+                            Quisque
+                            gravida <br> eu lacus et consequat. Interdum et malesuada <br> fames ac ante ipsum primis in
+                            faucibus.
+                        </p>
+                        <button class=" btn btn-outline-danger btn-glow">1400$ <span
+                                class="text-decoration-line-through">1800$</span></button>
+                        <button class="btn btn-outline-danger btn-glow">Buy Now</button>
+                        <button class="btn btn-outline-danger btn-glow ">for new user only</button>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://i.pinimg.com/originals/32/40/ea/3240ea0047cf8c97dd5b946f67927653.jpg"
+                    class="d-block w-100" alt="Slide 2">
+                <div class="overlay">
+                    <div class="sliding-shape"></div>
+                    <div class="overlay-content">
+                        <h2 class="strong">God's Eye</h2>
+                        <p>Class aptent taciti sociosqu ad litora torquent per <br> conubia, per inceptos himenaeos.
+                            Quisque
+                            gravida <br> eu lacus et consequat. Interdum et malesuada <br> fames ac ante ipsum primis in
+                            faucibus.
+                        </p>
+                        <button class=" btn btn-outline-danger btn-glow">1400$ <span
+                                class="text-decoration-line-through">1800$</span></button>
+                        <button class="btn btn-outline-danger btn-glow">Buy Now</button>
+                        <button class="btn btn-outline-danger btn-glow ">for new user only</button>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://i.pinimg.com/736x/17/7e/e7/177ee721ba72c3cde44570e4ce1def59.jpg" class="d-block w-100"
+                    alt="Slide 3">
+                <div class="overlay">
+                    <div class="sliding-shape"></div>
+                    <div class="overlay-content">
+                        <h2 class="strong">Dark Reign</h2>
+                        <p>Class aptent taciti sociosqu ad litora torquent per <br> conubia, per inceptos himenaeos.
+                            Quisque
+                            gravida <br> eu lacus et consequat. Interdum et malesuada <br> fames ac ante ipsum primis in
+                            faucibus.
+                        </p>
+                        <button class=" btn btn-outline-danger btn-glow">1400$ <span
+                                class="text-decoration-line-through">1800$</span></button>
+                        <button class="btn btn-outline-danger btn-glow">Buy Now</button>
+                        <button class="btn btn-outline-danger btn-glow ">for new user only</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+    </div>
+
+    <!-- anime cherecter -->
+    <div class="anime-character left-character">
+        <img src="https://demo2.wpopal.com/hitboox/wp-content/uploads/2024/12/h1_img-4.png" class="img-fluid"
+            alt="Anime Character Left">
+    </div>
+
+    <!-- Right Side Character -->
+    <div class="anime-character right-character">
+        <img src="https://templates.envytheme.com/zelda/default/assets/img/ninja.png" class="img-fluid"
+            alt="Anime Character Right">
+    </div>
+
+
+    <!-- tournament -->
+    <div id="tournament" class="container"
+        style="background :url(https://games.help.crunchyroll.com/hc/theming_assets/01J97JT6Y1CQ2GX3XKFJ8AGT6G) no-repeat center center;">
+        <h1 class="tournament-title">BATTLES EXTREME MASTERS TOURNAMENT</h1>
+
+        <div class="match-card">
+            <div class="row">
+                <div class="col-md-5 team left">
+                    <img src="https://templates.envytheme.com/zelda/default/assets/img/team2.png" alt="Fierce Logo">
+                    <span class="team-name">FIERCE</span>
+                </div>
+                <div class="col-md-2 score">9 : 14</div>
+                <div class="col-md-5 team right">
+                    <span class="team-name">DEVLIS</span>
+                    <img src="https://templates.envytheme.com/zelda/default/assets/img/team1.png" alt="Devlis Logo">
+                </div>
+            </div>
+            <p class="match-time">20TH MAY 2024, 23:00</p>
+            <div class="watch-links">
+                <a href="#">WATCH</a>
+            </div>
+        </div>
+
+        <div class="match-card">
+            <div class="row">
+                <div class="col-md-5 team left">
+                    <img src="https://templates.envytheme.com/zelda/default/assets/img/team3.png" alt="Skullking Logo">
+                    <span class="team-name">SKULLKING</span>
+                </div>
+                <div class="col-md-2 score">10 : 8</div>
+                <div class="col-md-5 team right">
+                    <span class="team-name">GURDIAN</span>
+                    <img src="https://templates.envytheme.com/zelda/default/assets/img/team4.png" alt="Gurdian Logo">
+                </div>
+            </div>
+            <p class="match-time">19TH MAY 2024, 22:00</p>
+            <div class="watch-links">
+                <a href="#">WATCH</a>
+            </div>
+        </div>
+
+        <div class="match-card">
+            <div class="row">
+                <div class="col-md-5 team left">
+                    <img src="https://templates.envytheme.com/zelda/default/assets/img/team5.png" alt="Rover Logo">
+                    <span class="team-name">ROVER</span>
+                </div>
+                <div class="col-md-2 score">10 : 10</div>
+                <div class="col-md-5 team right">
+                    <span class="team-name">GLEOPSIS</span>
+                    <img src="https://templates.envytheme.com/zelda/default/assets/img/team6.png" alt="Gleopsis Logo">
+                </div>
+            </div>
+            <p class="match-time">18TH MAY 2024, 21:00</p>
+            <div class="watch-links">
+                <a href="#">WATCH</a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- accordion  -->
+    <div class="container my-5">
+        <div class="accordion" id="servicesAccordion">
+
+            <!-- Item 1 -->
+            <div class="accordion-item" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                <div class="card-header">
+                    <div class="number text-opacity-75">01</div>
+                    <div class="title-text text-light">Full game development</div>
+                </div>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#servicesAccordion">
+                    <div class="accordion-body">
+                        <div class="content">
+                            <p class="text-light">We develop mobile, desktop and web games with a completely functional
+                                final product.</p>
+                            <button class="btn-learn mt-3">LEARN MORE</button>
+                        </div>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYFd0Wpe_CM6HMWq_8dbUyfNnP__bZOJL4Sg&s"
+                            alt="Game Dev Image">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="accordion-item" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                <div class="card-header">
+                    <div class="number text-opacity-75">02</div>
+                    <div class="title-text text-light">2D art and animations</div>
+                </div>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#servicesAccordion">
+                    <div class="accordion-body">
+                        <div class="content">
+                            <p class="text-light">Beautiful 2D designs and smooth animations for games and media.</p>
+                            <button class="btn-learn mt-3">LEARN MORE</button>
+                        </div>
+                        <img src="https://i.redd.it/perfect-world-v0-66radffwuocd1.jpg?width=719&format=pjpg&auto=webp&s=6705d0efddc139b63e7f7401088336877f387c5a"
+                            alt="2D Art Image">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="accordion-item" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                <div class="card-header">
+                    <div class="number text-opacity-75">03</div>
+                    <div class="title-text text-light">3D Modelling</div>
+                </div>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#servicesAccordion">
+                    <div class="accordion-body">
+                        <div class="content">
+                            <p class="text-light">High-quality 3D models for characters, environments, and props.</p>
+                            <button class="btn-learn mt-3">LEARN MORE</button>
+                        </div>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7ALPaaPhTQdv7zfxruiKPuxFy8wh1SUMlPA&s"
+                            alt="3D Model Image">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+
+    <!-- Product Grid -->
+    <div class="container mt-5"
+        style="background: url(https://www.hdwallpapers.in/download/athena_cao_cao_charlotte_cheng_yaojin_dian_wei_dongfang_yao_hd_honor_of_kings-HD.jpg) no-repeat center center/cover;  background-attachment: fixed; color: white;">
+        <h2 class="fw-bold bg-dark">Most Popular Products</h2>
+
+        <!-- Tab Navigation -->
+        <div class="tab-links mt-3">
+            <a href="#" class="active">NEW</a>
+            <a href="#">HIGHLIGHTS</a>
+            <a href="#">COMING SOON</a>
+        </div>
+
+        <!-- Bootstrap Carousel -->
+        <div id="gameCarousel" class="carousel slide mt-4" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <div class="game-card">
+                                <img src="https://atvargyt.com/demo/HTML/wicodus/assets/img/content/cont/cg_01.jpg"
+                                    alt="Creature 2020">
+                                <div class="game-title">CREATURE 2020</div>
+                                <div class="game-price">€24.99</div>
+                                <div class="game-genre">ACTION, ADVENTURE</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="game-card">
+                                <img src="https://atvargyt.com/demo/HTML/wicodus/assets/img/content/cont/cg_02.jpg"
+                                    alt="Shadow Leap">
+                                <div class="game-title">SHADOW LEAP</div>
+                                <div class="game-price">€22.99</div>
+                                <div class="game-genre">ACTION, ADVENTURE</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="game-card">
+                                <img src="https://atvargyt.com/demo/HTML/wicodus/assets/img/content/cont/cg_03.jpg"
+                                    alt="MechaOne">
+                                <div class="game-title">MECHAONE: NEW GEN.</div>
+                                <div class="game-price">€44.99</div>
+                                <div class="game-genre">ACTION, ADVENTURE</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="game-card">
+                                <img src="https://atvargyt.com/demo/HTML/wicodus/assets/img/content/cont/cg_04.jpg"
+                                    alt="Death Stranding: Golden Mask">
+                                <div class="game-title">DEATH STRANDING: GOLDEN</div>
+                                <div class="game-price">€44.99</div>
+                                <div class="game-genre">ACTION, ADVENTURE</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <div class="game-card">
+                                <img src="https://atvargyt.com/demo/HTML/wicodus/assets/img/content/cont/cg_05.jpg"
+                                    alt="Game 5">
+                                <div class="game-title">FUTURE WARRIOR</div>
+                                <div class="game-price">€29.99</div>
+                                <div class="game-genre">RPG, ACTION</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="game-card">
+                                <img src="https://atvargyt.com/demo/HTML/wicodus/assets/img/content/cont/cg_06.jpg"
+                                    alt="Game 6">
+                                <div class="game-title">GALACTIC RAIDERS</div>
+                                <div class="game-price">€19.99</div>
+                                <div class="game-genre">SHOOTER, ADVENTURE</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="game-card">
+                                <img src="https://rukminim2.flixcart.com/image/850/1000/xif0q/code-in-the-box-game/d/p/1/pc-black-myth-wukong-steam-pc-digital-download-offline-no-cd-dvd-original-imah4ybjza9m9ygn.jpeg?q=90&crop=false"
+                                    alt="Game 7">
+                                <div class="game-title">DEEP SPACE</div>
+                                <div class="game-price">€39.99</div>
+                                <div class="game-genre">STRATEGY, SCI-FI</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="game-card">
+                                <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/d265d2182658189.65314fb438d17.png"
+                                    alt="Game 8">
+                                <div class="game-title">LEGENDS REBORN</div>
+                                <div class="game-price">€49.99</div>
+                                <div class="game-genre">RPG, FANTASY</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#gameCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#gameCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+
+    </div>
+
+    <!-- striming -->
+    <div id="striming" class="container mt-5">
+        <h2 class="fw-bold">STREM PLATFORM</h2>
+        <!-- Tab Navigation -->
+        <ul class="nav nav-tabs">
+            <li class="nav-item">
+                <a class="nav-link active" data-bs-toggle="tab" href="#twitch">TWITCH</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#youtube">YOUTUBE</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#mixer">MIXER</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#vimeo">VIMEO</a>
+            </li>
+        </ul>
+
+        <!-- Tab Content -->
+        <div class="tab-content gallery-container">
+            <!-- TWITCH Content -->
+            <div id="twitch" class="tab-pane fade show active">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="video-card position-relative overflow-hidden rounded shadow-lg"
+                            style="aspect-ratio: 16 / 9;">
+                            <iframe
+                                src="https://www.youtube.com/embed/NlZxDjHVBrs?autoplay=1&mute=1&controls=0&showinfo=0&rel=0&modestbranding=1"
+                                allow="autoplay; encrypted-media" allowfullscreen
+                                class="w-100 h-100 border-0 position-absolute top-0 start-0">
+                            </iframe>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="video-card position-relative overflow-hidden rounded shadow-lg"
+                            style="aspect-ratio: 16 / 9;">
+                            <iframe
+                                src="https://www.youtube.com/embed/4WSXV4QRGtQ?autoplay=1&mute=1&controls=0&showinfo=0&rel=0&modestbranding=1"
+                                allow="autoplay; encrypted-media" allowfullscreen
+                                class="w-100 h-100 border-0 position-absolute top-0 start-0">
+                            </iframe>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mt-3">
+                        <div class="video-card position-relative overflow-hidden rounded shadow-lg"
+                            style="aspect-ratio: 16 / 9;">
+                            <iframe
+                                src="https://www.youtube.com/embed/fKoHcAM0PEk?autoplay=1&mute=1&controls=0&showinfo=0&rel=0&modestbranding=1"
+                                allow="autoplay; encrypted-media" allowfullscreen
+                                class="w-100 h-100 border-0 position-absolute top-0 start-0">
+                            </iframe>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mt-3">
+                        <div class="video-card position-relative overflow-hidden rounded shadow-lg"
+                            style="aspect-ratio: 16 / 9;">
+                            <iframe
+                                src="https://www.youtube.com/embed/JA4MIUy5Fgo?autoplay=1&mute=1&controls=0&showinfo=0&rel=0&modestbranding=1"
+                                allow="autoplay; encrypted-media" allowfullscreen
+                                class="w-100 h-100 border-0 position-absolute top-0 start-0">
+                            </iframe>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mt-3">
+                        <div class="video-card position-relative overflow-hidden rounded shadow-lg"
+                            style="aspect-ratio: 16 / 9;">
+                            <iframe
+                                src="https://www.youtube.com/embed/cUeVdA3h35A?autoplay=1&mute=1&controls=0&showinfo=0&rel=0&modestbranding=1"
+                                allow="autoplay; encrypted-media" allowfullscreen
+                                class="w-100 h-100 border-0 position-absolute top-0 start-0">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- YOUTUBE Content -->
+            <div id="youtube" class="tab-pane fade">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="embed-responsive embed-responsive-16by9 border rounded shadow-sm">
+                            <iframe class="embed-responsive-item"
+                                src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&mute=1&controls=0&showinfo=0&rel=0&modestbranding=1"
+                                allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="embed-responsive embed-responsive-16by9 border rounded shadow-sm">
+                            <iframe class="embed-responsive-item"
+                                src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&mute=1&controls=0&showinfo=0&rel=0&modestbranding=1"
+                                allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MIXER Content -->
+                <div id="mixer" class="tab-pane fade">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="embed-responsive embed-responsive-16by9 border rounded shadow-sm">
+                                <iframe class="embed-responsive-item"
+                                    src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&mute=1&controls=0&showinfo=0&rel=0&modestbranding=1"
+                                    allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="embed-responsive embed-responsive-16by9 border rounded shadow-sm">
+                                <iframe class="embed-responsive-item"
+                                    src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&mute=1&controls=0&showinfo=0&rel=0&modestbranding=1"
+                                    allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- VIMEO Content -->
+                <div id="vimeo" class="tab-pane fade">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9qB3DDz9yVmbfS-dhHJgzLW6mKuUs-sypoFeBi_-MCzQHtfodhEyLa6hwCsnNa_rcV54&usqp=CAU"
+                                    alt="Vimeo Stream">
+                                <div class="overlay">
+                                    <i class="bi bi-play-circle"></i> LIVE NOW
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="image-container">
+                                <img src="https://gamefaqs.gamespot.com/a/box/8/7/9/907879_front.jpg"
+                                    alt="Vimeo Stream">
+                                <div class="overlay">
+                                    <i class="bi bi-play-circle"></i> LIVE NOW
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- news -->
+        <section id="news" class="news container"
+style="background: url(https://www.slantmagazine.com/wp-content/uploads/2024/08/blackmythwukong.jpg) no-repeat center center/cover;  background-attachment: fixed; color: white;">
+            
+            <div class="container py-5">
+                <h2 class="mb-4 bg-dark">Latest News</h2>
+
+                <div class="row g-4">
+                    <!-- News Item 1 -->
+                    <div class="col-12">
+                        <div class="news-card d-flex position-relative">
+                            <img src="https://atvargyt.com/demo/HTML/wicodus/assets/img/content/img_01.jpg"
+                                class="news-image" alt="News 1">
+                            <div class="news-content">
+                                <h4>MAGNIS DEVELOPERS SPEAK OUT ON 'DEATH MARCH'</h4>
+                                <p class=""> Cras quis lacus dolor, Quisque dictum sollicitudin - 4th October 2021
+                                </p>
+                                <p>Donec vestibulum, odio a sagittis vestibulum, eros nunc consectetur ex, eu tincidunt
+                                    neque lacus ac lorem.</p>
+                                <a href="#" class="btn btn-outline-danger">READ MORE</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- News Item 2 -->
+                    <div class="col-12">
+                        <div class="news-card d-flex position-relative">
+                            <img src="https://atvargyt.com/demo/HTML/wicodus/assets/img/content/img_02.jpg"
+                                class="news-image" alt="News 2">
+                            <div class="news-content">
+                                <h4>GET CONSCETETUR IN THE NEW HUMBLE BUNDLE</h4>
+                                <p class=""> Cras quis lacus dolor, Quisque dictum sollicitudin - 4th October 2021
+                                </p>
+                                <p>Donec vestibulum, odio a sagittis vestibulum, eros nunc consectetur ex, eu tincidunt
+                                    neque lacus ac lorem.</p>
+                                <a href="#" class="btn btn-outline-danger">READ MORE</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- News Item 3 -->
+                    <div class="col-12">
+                        <div class="news-card d-flex position-relative">
+                            <img src="https://atvargyt.com/demo/HTML/wicodus/assets/img/content/img_03.jpg"
+                                class="news-image" alt="News 3">
+                            <div class="news-content">
+                                <h4>PARTURIENT 2 COMES WITH DANTE'S COAT</h4>
+                                <p class=""> Cras quis lacus dolor, Quisque dictum sollicitudin - 4th October 2021
+                                </p>
+                                <p>Donec vestibulum, odio a sagittis vestibulum, eros nunc consectetur ex, eu tincidunt
+                                    neque lacus ac lorem.</p>
+                                <a href="#" class="btn btn-outline-danger">READ MORE</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contac  us" class="get in touch"
+            style="background: url(https://i.pinimg.com/originals/b3/46/9f/b3469fb894b2dc9ffd88d54e92e3c1e4.jpg)no-repeat center center/cover;  background-attachment: fixed; color: white;">
+            <div class="container contact-section">
+                <div class="row w-100 justify-content-center">
+                    <div class="col-lg-6">
+                        <div class=" box contact-container">
+                            <h2 class="text-center">Contact Us</h2>
+                            <p class="text-center">Get in touch with us for any inquiries or support.</p>
+                            <form>
+                                <div class="row mb-3">
+                                    <div class="col">
+                                        <input type="text" class="form-control" placeholder="Your Name">
+                                    </div>
+                                    <div class="col">
+                                        <input type="email" class="form-control" placeholder="Your Email Address">
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Subject">
+                                </div>
+                                <div class="mb-3">
+                                    <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+                                </div>
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-custom w-100">Send It Over</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="card p-4 ">
+                            <h5 class="card-title">Company</h5>
+                            <p><i class="bi bi-geo-alt"></i> 100 W Laurel Ln, Etowah, NC, 28729</p>
+                            <p><i class="bi bi-telephone"></i> (812) 445-3742</p>
+                            <p>We are here to assist you with any concerns.</p>
+                            <h5 class="mt-3">Office</h5>
+                            <p>2265 N 2453rd Rd, Marseilles, IL, 61341</p>
+                            <p>Lee St, Orwigsburg, PA, 17961</p>
+                            <h5 class="mt-3">Follow Us</h5>
+                            <p>
+                                <i class="bi bi-twitter"></i>
+                                <i class="bi bi-facebook"></i>
+                                <i class="bi bi-dribbble"></i>
+                                <i class="bi bi-instagram"></i>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-dark text-white pt-4 pb-4">
+            <div class="container">
+                <div class="row">
+                    <!-- Community Section -->
+                    <div class="col-md-2">
+                        <h5>Community</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white text-decoration-none">Blog</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Forum</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Events</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Help Section -->
+                    <div class="col-md-2">
+                        <h5>Help</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white text-decoration-none">Support Center</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">FAQs</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- About Us Section -->
+                    <div class="col-md-2">
+                        <h5>About Us</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white text-decoration-none">Our Story</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Careers</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Mission</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Many Ways to Pay Section -->
+                    <div class="col-md-2">
+                        <h5>Many Ways to Pay</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white text-decoration-none">Credit Cards</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">PayPal</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Crypto</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Trustpilot Review Section -->
+                    <div class="col-md-4">
+                        <h5>Trustpilot Review</h5>
+                        <a href="https://www.trustpilot.com/" target="_blank" class="text-white text-decoration-none">
+                            <img src="img/Daco_5885660.png" alt="Trustpilot Review" class="img-fluid "
+                                style="height: 100px; width: 200px;">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Bottom -->
+                <div class="text-center mt-3">
+                    <p>&copy; 2025 Your Company. All Rights Reserved.</p>
+                </div>
+            </div>
+            <a href="#top" class="btn btn-dark back-to-top text-light text-center ">↑</a>
+        </footer>
+</body>
+
+</html>
